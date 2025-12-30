@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+h2 {
+    color: #333;
+    margin: 20px 0 10px 0;
+    font-size: 1.3em;
+}
+
+/* Message de succès/erreur */
+.message {
+    background: #ff6600;
+    color: white;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    border-radius: 3px;
+    text-align: center;
+    font-weight: normal;
+}
+
+.message.error {
+    background: #d9534f;
+}
+
+/* Section avec bordure */
+.section {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: white;
+}
+
+/* Formulaire */
+form {
+    margin: 15px 0;
+}
+
+form table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+form table td {
+    padding: 8px;
+    vertical-align: middle;
+}
+
+form table td:first-child {
+    text-align: left;
+    font-weight: normal;
+    width: 150px;
+}
+
+label {
+    display: inline-block;
+    font-weight: normal;
+    color: #333;
+}
+
+input[type="text"],
+input[type="date"] {
+    padding: 6px;
+    border: 1px solid #ccc;
+    width: 250px;
+    font-size: 1em;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus {
+    outline: none;
+    border-color: #66afe9;
+}
+
+button {
+    padding: 8px 20px;
+    background: #5cb85c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+    border-radius: 3px;
+}
+
+button:hover {
+    background: #4cae4c;
+}
+
+/* Tableau des exercices */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+thead {
+    background: #ff6600;
+    color: white;
+}
+
+th {
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #ff6600;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+tbody tr {
+    background: white;
+}
+
+tbody tr:nth-child(even) {
+    background: #e6f2ff;
+}
+
+tbody tr:hover {
+    background: #d9e8f7;
+}
+
+/* Liens d'action */
+.actions a {
+    color: #0066cc;
+    text-decoration: underline;
+    margin: 0 5px;
+}
+
+.actions a:hover {
+    color: #004499;
+}
+
+/* Boutons stylisés comme des liens */
+.btn-modifier {
+    color: #0066cc;
+    text-decoration: underline;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    font-size: 1em;
+}
+
+.btn-supprimer {
+    color: #cc0000;
+    text-decoration: underline;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    font-size: 1em;
+}
+
+.btn-annuler {
+    padding: 8px 20px;
+    background: #d9534f;
+    color: white;
+    text-decoration: none;
+    border-radius: 3px;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+/* Page de confirmation de suppression */
+.warning-box {
+    border: 2px solid #ff6600;
+    padding: 30px;
+    margin: 50px auto;
+    max-width: 600px;
+    background: #fff;
+    text-align: center;
+}
+
+.warning-box h1 {
+    color: #ff6600;
+    margin-bottom: 20px;
+}
+
+.exercice-info {
+    background: #f9f9f9;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #ddd;
+}
+
+.exercice-info h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.action-buttons {
+    margin-top: 20px;
+}
+
+.action-buttons a {
+    display: inline-block;
+    padding: 10px 25px;
+    margin: 0 10px;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.action-buttons .btn-supprimer {
+    background: #d9534f;
+    color: white;
+    padding: 10px 25px;
+}
+
+.action-buttons .btn-annuler {
+    background: #5cb85c;
+    color: white;
+}
+
+/* Figure caption */
+.figure-caption {
+    text-align: center;
+    font-style: italic;
+    color: #666;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+/* Message de succès en ORANGE */
+.success {
+    background: #ff6600;
+    color: white;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    border-radius: 3px;
+    text-align: center;
+    font-weight: normal;
+}
+
+/* Message d'erreur en ROUGE */
+.error {
+    background: #d9534f;
+    color: white;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    border-radius: 3px;
+    text-align: center;
+    font-weight: normal;
+}
